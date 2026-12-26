@@ -1,0 +1,12 @@
+sample=0 temp_x10=245 state=NORMAL fan=0
+sample=1 temp_x10=305 state=HOT fan=1
+sample=2 temp_x10=299 state=HOT fan=1
+sample=3 temp_x10=290 state=HOT fan=1
+sample=4 temp_x10=280 state=NORMAL fan=0
+sample=5 temp_x10=-999 state=FAULT fan=0
+sample=6 temp_x10=-999 state=FAULT fan=0
+sample=7 temp_x10=240 state=NORMAL fan=0
+PASS circular history: last 16 samples after 625 rotations
+PASS ordered samples=10000 transitions=5000 hysteresis + sensor fault recovery
+PASS binary semaphore: owner priority=1, medium ran before high acquired=1
+PASS mutex: owner priority=3, medium ran before high acquired=0

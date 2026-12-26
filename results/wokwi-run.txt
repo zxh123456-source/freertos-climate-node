@@ -1,0 +1,40 @@
+Wokwi CLI v0.29.1 (0aa185144b92)
+Connected to Wokwi Simulation API 1.0.0-20261220-g774b7bd9
+Starting simulation...
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+temp=240 hum=550 state=0
+[ESP32 climate control regression] Expected text matched: "temp=240 hum=550 state=0"
+[ESP32 climate control regression] expect-pin esp:18 == 0
+[ESP32 climate control regression] expect-pin esp:19 == 0
+temp=335 hum=710 state=1
+[ESP32 climate control regression] Expected text matched: "temp=335 hum=710 state=1"
+[ESP32 climate control regression] expect-pin esp:18 == 1
+[ESP32 climate control regression] expect-pin esp:19 == 1
+temp=290 hum=710 state=1
+[ESP32 climate control regression] Expected text matched: "temp=290 hum=710 state=1"
+[ESP32 climate control regression] expect-pin esp:18 == 1
+[ESP32 climate control regression] expect-pin esp:19 == 1
+temp=280 hum=710 state=0
+[ESP32 climate control regression] Expected text matched: "temp=280 hum=710 state=0"
+[ESP32 climate control regression] expect-pin esp:18 == 0
+[ESP32 climate control regression] expect-pin esp:19 == 0
+temp=-999 hum=0 state=2
+[ESP32 climate control regression] Expected text matched: "temp=-999 hum=0 state=2"
+[ESP32 climate control regression] expect-pin esp:18 == 0
+[ESP32 climate control regression] expect-pin esp:19 == 1
+temp=280 hum=710 state=0
+[ESP32 climate control regression] Expected text matched: "temp=280 hum=710 state=0"
+[ESP32 climate control regression] expect-pin esp:18 == 0
+[ESP32 climate control regression] expect-pin esp:19 == 0
+[ESP32 climate control regression] Scenario completed successfully
+VCD file written to: ../../results/climate.vcd
